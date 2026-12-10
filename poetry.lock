@@ -20,13 +20,13 @@ trio = ["trio (>=0.32.0)"]
 
 [[package]]
 name = "authlib"
-version = "1.9.4"
+version = "1.9.11"
 description = "The ultimate Python library in building OAuth and OpenID Connect servers and clients."
 optional = false
 python-versions = ">=3.10"
 files = [
-    {file = "authlib-1.9.4-py2.py3-none-any.whl", hash = "sha256:1b092ea87ba11cf3bd06d38ec993d82bc6255995fcd85ee436cbbba1d050b2fc"},
-    {file = "authlib-1.9.4.tar.gz", hash = "sha256:f55a25f561f1f157ceca64da9df776f469f23715ac89ee338aa2f83dc9774e13"},
+    {file = "authlib-1.9.11-py2.py3-none-any.whl", hash = "sha256:d1948a155562ffe4090ff68f3475d1708f141fc3774ae7d45ccfb3fdaa8fa5b0"},
+    {file = "authlib-1.9.11.tar.gz", hash = "sha256:be5949a75d1b6c561098f2d4c79bba58ccfd162efdf94848331378c75de99636"},
 ]
 
 [package.dependencies]
@@ -35,13 +35,13 @@ joserfc = ">=1.6.8"
 
 [[package]]
 name = "certifi"
-version = "2026.10.23"
+version = "2026.11.20"
 description = "Python package for providing Mozilla's CA Bundle."
 optional = false
 python-versions = ">=3.7"
 files = [
-    {file = "certifi-2026.10.23-py3-none-any.whl", hash = "sha256:e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1"},
-    {file = "certifi-2026.10.23.tar.gz", hash = "sha256:a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd"},
+    {file = "certifi-2026.11.20-py3-none-any.whl", hash = "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"},
+    {file = "certifi-2026.11.20.tar.gz", hash = "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"},
 ]
 
 [[package]]
@@ -158,13 +158,13 @@ pycparser = {version = "*", markers = "implementation_name != \"PyPy\""}
 
 [[package]]
 name = "click"
-version = "8.5.0"
+version = "8.5.1"
 description = "Composable command line interface toolkit"
 optional = false
 python-versions = ">=3.10"
 files = [
-    {file = "click-8.5.0-py3-none-any.whl", hash = "sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360"},
-    {file = "click-8.5.0.tar.gz", hash = "sha256:ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34"},
+    {file = "click-8.5.1-py3-none-any.whl", hash = "sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"},
+    {file = "click-8.5.1.tar.gz", hash = "sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4"},
 ]
 
 [[package]]
@@ -180,70 +180,73 @@ files = [
 
 [[package]]
 name = "cryptography"
-version = "50.0.2"
+version = "51.0.1"
 description = "cryptography is a package which provides cryptographic recipes and primitives to Python developers."
 optional = false
 python-versions = "!=3.9.0,!=3.9.1,>=3.9"
 files = [
-    {file = "cryptography-50.0.2-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:fa8f5efb344d6908a1ce62f4a24e2e5780f825d6f53f5f50ec5ffacac72936cb"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:79def8d059362e7831389ed3be0ecdf58a89386e1271e35dd9f5af84e81bffd0"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:f9f6143a8c75945eb960d9eb98905a441394abfa24afaae239d514ffb2586480"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux_2_28_ppc64le.whl", hash = "sha256:a582ab2ae1d34f67112cadc86702774c9ea4374df6bca6afe672817203c99134"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:4061c0079120205fb760c58acab6443e217307dcf05e3702cf970e0689972856"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux_2_31_armv7l.whl", hash = "sha256:ac9ed99d81760c62fe89d5f0815cdfa1ba9a35141cf30f1c2d044f04b4803d2e"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:87e9ce85beb6b328ba370cc6e6aea483c92617b4c95b1d33a49297eb662bfb04"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux_2_34_ppc64le.whl", hash = "sha256:f265528741e048bce55c3463ed721fb0aa45a5888d8add8cfeccb3035451bbdc"},
-    {file = "cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:9dab55f57c74c3cad24c323bacbbd04be4705ba6eb0d92e920b1fc4837ed5079"},
-    {file = "cryptography-50.0.2-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:25784ce8b9621c90c643efb9e1e2162ab3b0224cae446ad5e70e7fcb1ce18b51"},
-    {file = "cryptography-50.0.2-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:85d0d9a31b9098e98534226d5686b47264b95e62ce459dc2e62fdfc809f9fe93"},
-    {file = "cryptography-50.0.2-cp311-abi3-win_amd64.whl", hash = "sha256:7afa5a6602a9f29af1f3a2965f831bae7c9d5d597b7cbb716d41ab3b7d89879c"},
-    {file = "cryptography-50.0.2-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:f785f6161f202ab04d8ca194158968798e480ca058943907972da5f12e2881e8"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:0ecbc5652bdb6fc9eaf89a7d196e20941adfe812f43bc4ca05d9150496821047"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:ab50ee449bf968271e820086f10a33d101dd060370abc10bcd22279be2656539"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:a9f7355e6fab51f6c369b86fb7571cffa05edee2c2121e0380a37fb9ac1cd5c1"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux_2_28_ppc64le.whl", hash = "sha256:94e5e9f108ee10471288214d3d233fbfbb492840a8457eb85178d643ddeb32c7"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:241449bf940a5d27309bd317e6f9a2af6932113818bb2b8f5c59ddc7ef16da18"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux_2_31_armv7l.whl", hash = "sha256:d8947001be83df1394050758ce0e745dd74fb134eef0a4b5124208dfc3a68c37"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux_2_34_aarch64.whl", hash = "sha256:4a20ce1e5cb4284a86692fdcba7cb8754185c6b2e5c56fcef3751cf451d3cdc2"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux_2_34_ppc64le.whl", hash = "sha256:84f964e537f916e2cc85199e5a88742e964939b575ac8598b3f9d6cc416cdaf1"},
-    {file = "cryptography-50.0.2-cp314-cp314t-manylinux_2_34_x86_64.whl", hash = "sha256:828d49b0ff5a0e3975865571c5d91dbbdd0d38d8289b249a163e9425413a5e05"},
-    {file = "cryptography-50.0.2-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:deb9fde5c60e437ee4821bc9bc39ff31b42135c27e1dc61ef0a629389c1de62e"},
-    {file = "cryptography-50.0.2-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:8c71ba2cd31fc93748c38e1b613200ff1c2665cbfd5341fe3a61cfde35a1430e"},
-    {file = "cryptography-50.0.2-cp314-cp314t-win_amd64.whl", hash = "sha256:78198641e5be9521beea5aa782bb551a58068d10e6eb04c9c680c1b69f2e7d45"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-macosx_11_0_arm64.whl", hash = "sha256:edc3342adf8f697fc5f59c887a304356f147b397809440ed64e2fa6af2f50f37"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:d370b8d1dfcdf7130178137f6fbee6140774a1acc6cacefc4b42643ec11d0a3a"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:f2f9bd7f90c64fe89253f0a2c05e3c4856072660429ce8831b4235bf29403a67"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux_2_28_aarch64.whl", hash = "sha256:e275096ea1e60cc595cda2836fd4a6c725d1125108b868be17f53684d164e2cc"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux_2_28_ppc64le.whl", hash = "sha256:b13478603dcd0a2479ff8e87e2c19a7d525734686fe3c49542472293a204212d"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux_2_28_x86_64.whl", hash = "sha256:58a0c478eeca76fe5e07993c5a0703def34a6dc6a0cda4f5564639b33112ffe7"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux_2_31_armv7l.whl", hash = "sha256:d38cdff612d06fa6a32840d5e1b1f7a27cee4a349aa9085d94a67789d6bfd408"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux_2_34_aarch64.whl", hash = "sha256:fdd28f912fccfec1846a94e2e1e8f9b0012f557f0c46fe4f3eb0d7a87afcf90b"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux_2_34_ppc64le.whl", hash = "sha256:cbc8738fd8526d80f35cb3a40d41f41a2e7030bb3b18b09a6778ef63d291c2fd"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl", hash = "sha256:e105ab60406787da31fccc883fc0f733af1efd78f0136a4599692c4083a73d0c"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-musllinux_1_2_aarch64.whl", hash = "sha256:6f8700550aa1474a91e5dc07049c46f98b423b5b1ddd0483e0b51362eeeaf5be"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-musllinux_1_2_x86_64.whl", hash = "sha256:c71be1cbfa5cd9a41ee452acf1eccd82b2c05950358b106ec8ceb83411d1a020"},
-    {file = "cryptography-50.0.2-cp315-abi3.abi3t-win_amd64.whl", hash = "sha256:c423ab384a46c4dff7217b2ea5ba2e11cffdeab6441acd04cf65a369caf0366c"},
-    {file = "cryptography-50.0.2-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:0ec5f09541743261e66e291b4a0cbf0fb2997aeaab6d9e9c740b9dba1b58d1c2"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:c5e67125c7dca78d199ec4e116aa93dbb83494808ecbb8211a2cb09b1bf41dbd"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:ee247f5c245c9a2fe7c8e2214e295918838e44e00a45a6718451e4004219e767"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:dfe9763530994147d9af1def057a5b9658b00e8f8fe8743d144d1e0911c2e454"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux_2_28_ppc64le.whl", hash = "sha256:58ddb5a8e3179d12f19e4ea34d2d32e9d63a4baa142c875c1eb59f41b7243acd"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:f21e8a22c8605750c7af886bab299a363721264061b4ac0a30efb73cfd58efc5"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux_2_31_armv7l.whl", hash = "sha256:9c8402a82ea0dc4ceeab793db05f0fafa8ca139ca34fcde5df0f596103c74107"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:0ddc924c04591c2811ca024d62ecad4f7f6f08af8939c211438f48a16bd23602"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux_2_34_ppc64le.whl", hash = "sha256:a6557e5f38e065ca9fbdaf7cfc7435ecb1d113aa81a022d1b51921ee7432e227"},
-    {file = "cryptography-50.0.2-cp39-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:1981f1db4630889b9ef7803fadef12b056f428cb6b85c27ba57b774793b6093c"},
-    {file = "cryptography-50.0.2-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:7a8701d6b584d76e909e3d305b7d126b41439876a5aaf76cddc67fc230eafa2e"},
-    {file = "cryptography-50.0.2-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:ce47f66801c20ec6c6632453bb5960fe38939e9306970b48b3a5a26de7745d94"},
-    {file = "cryptography-50.0.2-cp39-abi3-win_amd64.whl", hash = "sha256:4e81d95e5bafc2d6e34e4bed780e53e4d5b9a2f928573428aa4d35fbec1eb0de"},
-    {file = "cryptography-50.0.2-pp311-pypy311_pp73-manylinux_2_28_aarch64.whl", hash = "sha256:92e665960f25fcdc73725b9cec7a3824f279ba97a98653afe9ffac2e43668f67"},
-    {file = "cryptography-50.0.2-pp311-pypy311_pp73-manylinux_2_28_x86_64.whl", hash = "sha256:eef4c2f3423810b3070ab391f85436d2f8bbfcb286ac15cbc73190b3563b1f1a"},
-    {file = "cryptography-50.0.2-pp311-pypy311_pp73-manylinux_2_34_aarch64.whl", hash = "sha256:7c6d0330c472d96f6a6afe24d80dfdf15176c33096f0a4397ae4c60f3dd3be48"},
-    {file = "cryptography-50.0.2-pp311-pypy311_pp73-manylinux_2_34_x86_64.whl", hash = "sha256:1ba34f04897fcdaa73f74145c25f3ec146fbd56593853e88adc2e811303c5f42"},
-    {file = "cryptography-50.0.2-pp311-pypy311_pp80-macosx_11_0_arm64.whl", hash = "sha256:3dc4fd8058cea1644971207d530e1a03a184a805ffc8ebdddf0599d78a331b81"},
-    {file = "cryptography-50.0.2-pp311-pypy311_pp80-win_amd64.whl", hash = "sha256:7b75de3c8b3be1cdb1052747c929440c3eea46c1bc2cb8a6e3a48388e9b7b452"},
-    {file = "cryptography-50.0.2.tar.gz", hash = "sha256:7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5"},
+    {file = "cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:bd30acaa76c9f3a0037cb2a9250558bf207b98b9fc97dc1322654986f8a789c2"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:51cc4746ce08b4c6eb6d923e2951e020f4caf4f42a9859a9e24a6fa9ca448536"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:aed7bd2c5880af4e8dca50e56433c2f796a024fd6320f6eec904e228fccecae9"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:ebbced27e4707c8871ba65533b3375a2686592f14a5e928d8006ecce8d548c95"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux_2_28_ppc64le.whl", hash = "sha256:3014ecec309c8d55716d36d0541d18f0bfaf6194e3651b3d4b0a9fe56163e2f7"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:da039a0be9bf0d9f45d9993dc73335791f254049fb0acedf83b8af86d6dd99d4"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux_2_31_armv7l.whl", hash = "sha256:fe98363c62de07fa9ac1644432df4981eeefede15d14284b75dd365493b0a4dd"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:5aab91224c3816f77309554a2ffa0d00df12c335fee028e17d448678a2bd71c3"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux_2_34_ppc64le.whl", hash = "sha256:b1748ebfe8a32c2540eccc4e6924f7029f8f689d5edf4a76121b00ce66c40198"},
+    {file = "cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54"},
+    {file = "cryptography-51.0.1-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:4378e87a8501905bbc787de83e54bc6e443e414733a761d121f565d6627d75ac"},
+    {file = "cryptography-51.0.1-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:cd58d026106a02004e3ddb0e4c117ae6dcd84efb2db406d5732e6410580d5dc9"},
+    {file = "cryptography-51.0.1-cp311-abi3-win_amd64.whl", hash = "sha256:4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854"},
+    {file = "cryptography-51.0.1-cp311-abi3-win_arm64.whl", hash = "sha256:4f5bfcf5736c4ab02a0fe25ae0fd1f9fc4153632e52bbe4a6f61a2cdd89d8ebe"},
+    {file = "cryptography-51.0.1-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:890b7fa3558f189b2e23386f4465f43ba1271b94e15b5740b742b29317d4643b"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:7c0ecac00bd3c9701f1c2c81e9c7e7a277522435fac7ae9bbefb89e9fa033679"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:752469503cefd78c5bf8a3fce5891c33e7a8599ea24975baf3a1625c965b72cc"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:cb527240fde4208f58f70060afe969f8918d44c040b806fea33f61656364fc3e"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux_2_28_ppc64le.whl", hash = "sha256:572def0ba14f110ea594f35291e812b934c411f7f02b62142256bfe74787fb73"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:d5de04ef28dd58d97305f2f654da669357e47c60c8f2e4fdb2c5f7dd810e8f91"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux_2_31_armv7l.whl", hash = "sha256:98df6c6e677430eb70bdde8311be813fb08cafecd0bd6e702c6c4ab780b9ec3c"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux_2_34_aarch64.whl", hash = "sha256:f5e4a92b9082051e025a19452879fb8007059a6b284830e02761ef01afd6981e"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux_2_34_ppc64le.whl", hash = "sha256:e0b1179e7035bd77020762cf396a32c05f2a6f1baaa81763bd1817b8f9577d2e"},
+    {file = "cryptography-51.0.1-cp314-cp314t-manylinux_2_34_x86_64.whl", hash = "sha256:cbb33b9310d5e7e6a7d3858f5f28d623086f30cecfa96f6907fa140c777384d7"},
+    {file = "cryptography-51.0.1-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:ddebf1cabba0b0b02a1d27f2ecbfe3f50f4fc2adcf05f013af2cbea7107d0692"},
+    {file = "cryptography-51.0.1-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:52cbae405ab72281a338266a7a265885389d6fec26c9b74b217a317265b9616f"},
+    {file = "cryptography-51.0.1-cp314-cp314t-win_amd64.whl", hash = "sha256:0cef2293d42372bff229bf460f4f54901f57bc5cfdd3ad22db5eae905e28fd1b"},
+    {file = "cryptography-51.0.1-cp314-cp314t-win_arm64.whl", hash = "sha256:f9c18c710877eb0207015c39cc5bb13d923072e3410fa21c0f8dbccd78ca4ef7"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-macosx_11_0_arm64.whl", hash = "sha256:6751dd8c1aedc60b4fe0bb2cac64cd09aace74025b0d3214c6a958e7ecf724d2"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:5d2e7fddfe039993a8603acb4f57638a0126705f1f04273325ae8f49cc8941a0"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:5ed059e81573cec7d19f9e98d64579e80350a4ba02d492d4c3de5a9cfd2a961d"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_28_aarch64.whl", hash = "sha256:9eb8ff98ecf6e3e9e6e8b71bf0c5947d9d78fce1ef1ee4f170448d3b3576d733"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_28_ppc64le.whl", hash = "sha256:3743b3b910d843ff9fd6727b90e19db8c8109d692b017e3389a1632f06eabfb5"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_28_x86_64.whl", hash = "sha256:3129a043c0e81426c840e6f0c2d7d90a7e316fe7eef4491338f3d78850d94fdc"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_31_armv7l.whl", hash = "sha256:c3b5831a0f464c3f1606b7e1bc788cddf4860d24f07c0564ba346bfca9724f92"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_aarch64.whl", hash = "sha256:69553d93ce383972bd24714f54eed406a793c6d9e8fe2c0054f9d7d57aa0f43e"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_ppc64le.whl", hash = "sha256:f2c7f771c1259e2641bc58beb94fbabb062dffe303f8b2b3c6723c1ba2bee454"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl", hash = "sha256:8a16167d118419d8d0e1a1b9121259f29eed950cb850f09842f917f8e1922e04"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-musllinux_1_2_aarch64.whl", hash = "sha256:4e802f7997fb7f77fe425df9d5e2da5e32ee2f01225a63ca785b8022cc811d41"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-musllinux_1_2_x86_64.whl", hash = "sha256:3123f6118e8a944984a6ad1aace9ef2431641702af27538830f2487a3b19bf0d"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-win_amd64.whl", hash = "sha256:68713d40dab5766a3549bd8b1d07e9aa0ba268c149cf72e2e6f074f095dc6104"},
+    {file = "cryptography-51.0.1-cp315-abi3.abi3t-win_arm64.whl", hash = "sha256:9f4e27da5422095442ac7d68acaa0f132e07ba9504ea9fe6f0950ecc311aab10"},
+    {file = "cryptography-51.0.1-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:2dee44de9454b6530a36f2eb8cc4945c4240b9c5684f6196b19500c5ab647fff"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:1910e35b139d9521455c7883e17b07d11a47ecbf45c75abf31324e27b0987eae"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:b5490f60ed5d4f30ac82248c09ed32fbf9c6db71d1bf71037063e4bbd7fce94f"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:ac0637b46738379d47752aba8beeb081fb5872e185616037a9879d5c3bf9d1cd"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux_2_28_ppc64le.whl", hash = "sha256:3616218ba56489bb9c78efea46a3b0e89c0ab9df261a2a8311bd08014eeb2d60"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:a9ce87e3b7c2c61e1372b350b2456e8944704f816fb1d9c16e884e783bf013e3"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux_2_31_armv7l.whl", hash = "sha256:8388960eb7b44bab321f8141dceeca9e10e329d48caf94352ff210ef66e09610"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:e144bf3a24ddf7aeec2310e9ffb56d55fc690e8a2e6f6c1b4bb6a565acc152ce"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux_2_34_ppc64le.whl", hash = "sha256:e64d87b262b6c63d85fadb2a90d464d0f966c2d57162b4ef5a96de8f3cce6fdb"},
+    {file = "cryptography-51.0.1-cp39-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:0555f595f0c11827b2560d7f426cb8e7f149647fea4c51c459145864aca46d4c"},
+    {file = "cryptography-51.0.1-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:ea75cbfc150a4341ba46e24242031aba4600321941a17b356ee740d9078e1f67"},
+    {file = "cryptography-51.0.1-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:6fe917cfba469a4a74cb2fd809d8ea31948f6435c3ce188cec79442667ab3490"},
+    {file = "cryptography-51.0.1-cp39-abi3-win_amd64.whl", hash = "sha256:f2fba05f966c2b3e7f04b7978ffaf79c6c857d1535b8345968bd81958ff3f89b"},
+    {file = "cryptography-51.0.1-pp312-pypy312_pp80-macosx_11_0_arm64.whl", hash = "sha256:f6fd4281d300fcdae8e26c8de037ad750eebba51a167199542d3b231992945eb"},
+    {file = "cryptography-51.0.1-pp312-pypy312_pp80-manylinux_2_28_aarch64.whl", hash = "sha256:c7c16cd854c7f1108c32deec31d5339cfc776a913b3d6f76fc8a259db11d90d2"},
+    {file = "cryptography-51.0.1-pp312-pypy312_pp80-manylinux_2_28_x86_64.whl", hash = "sha256:d22a62b50dd47cdc029f83a577a3323c93b68a7f739cc2dce48802e39b86f55c"},
+    {file = "cryptography-51.0.1-pp312-pypy312_pp80-manylinux_2_34_aarch64.whl", hash = "sha256:113c0b44fd338759c34f3abeb13e702f1eafba3208ab17657a837871ce6be955"},
+    {file = "cryptography-51.0.1-pp312-pypy312_pp80-manylinux_2_34_x86_64.whl", hash = "sha256:1f4ade0139eedcecb3777744c75b200b1886ca5d039f817030f5b6f49fdc40b8"},
+    {file = "cryptography-51.0.1-pp312-pypy312_pp80-win_amd64.whl", hash = "sha256:8d0835ab911560fe3f05a7788962702100bdc7a0673448f9079fe1daf5218a80"},
+    {file = "cryptography-51.0.1.tar.gz", hash = "sha256:1f763c5bcb70bd3edcf94ba085ea576de3e1f8ca77703b7c06838a67762d7483"},
 ]
 
 [package.dependencies]
@@ -254,13 +257,13 @@ ssh = ["bcrypt (>=3.1.5)"]
 
 [[package]]
 name = "diamond-miner"
-version = "1.1.10"
+version = "1.1.11"
 description = "High-speed, Internet-scale, load-balanced paths discovery."
 optional = false
 python-versions = "<4.0,>=3.11"
 files = [
-    {file = "diamond_miner-1.1.10-py3-none-any.whl", hash = "sha256:43369417eddb61dcd9647a81b1063848e573efc59a1faa354ff46010d126b1d8"},
-    {file = "diamond_miner-1.1.10.tar.gz", hash = "sha256:e0b1db42706e7153b2715a7796aced1fe148a16115975bb4631eb8a8ec79f036"},
+    {file = "diamond_miner-1.1.11-py3-none-any.whl", hash = "sha256:a9156e5b65cfb83a96393495283fbbf349b79e22463e0893e4349a65f0fda25c"},
+    {file = "diamond_miner-1.1.11.tar.gz", hash = "sha256:cff22c5fa4988cc3e5123e9e623b850dc858400ba124a5a6fec9fc18d5e1c3e3"},
 ]
 
 [package.dependencies]
@@ -271,13 +274,13 @@ zstandard = ">=0.21.0,<0.22.0"
 
 [[package]]
 name = "dioptra-iris-client"
-version = "0.5.11"
+version = "0.5.12"
 description = "Python client for the Iris API."
 optional = false
 python-versions = "<3.14,>=3.11"
 files = [
-    {file = "dioptra_iris_client-0.5.11-py3-none-any.whl", hash = "sha256:446fcf0aaacf0d130f57b1d5c1e2b6d724afa4d0a44b6a56af230052d04ce0f9"},
-    {file = "dioptra_iris_client-0.5.11.tar.gz", hash = "sha256:4e675c2b5d7f6c4a03ebaf99480d219281951932fce2d5ed2a0144b18edd33d4"},
+    {file = "dioptra_iris_client-0.5.12-py3-none-any.whl", hash = "sha256:f0c765a0ea03db7929adacff08e4996d0cb9f0d776658608887fbb4a1a30d850"},
+    {file = "dioptra_iris_client-0.5.12.tar.gz", hash = "sha256:b75bb4e6ba7d0d5be8cc18e0b565fcf40a969c01f332db71ac1ac5c39b248ff8"},
 ]
 
 [package.dependencies]
@@ -287,13 +290,13 @@ httpx = ">=0.25.0,<0.26.0"
 
 [[package]]
 name = "filelock"
-version = "4.2.8"
+version = "4.4.1"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 files = [
-    {file = "filelock-4.2.8-py3-none-any.whl", hash = "sha256:c2be657e2c279cb032af8e4ea8ce2e20aa982e540be77fcaa34910d068ac2510"},
-    {file = "filelock-4.2.8.tar.gz", hash = "sha256:23df640ac0c3351f8d15c9739072d63be9078758b7d102a2183277ceb96605a3"},
+    {file = "filelock-4.4.1-py3-none-any.whl", hash = "sha256:ad75cb203ffab4d77b81f1f11fa50bde1000738861b75e86aa28e101c2616e97"},
+    {file = "filelock-4.4.1.tar.gz", hash = "sha256:d56f9fd017c8ca443c70e44615f6c7f02d7396d302520ea9f8af01ce646fc28b"},
 ]
 
 [[package]]
@@ -354,13 +357,13 @@ socks = ["socksio (==1.*)"]
 
 [[package]]
 name = "idna"
-version = "3.20"
+version = "3.21"
 description = "Internationalized Domain Names in Applications (IDNA)"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 files = [
-    {file = "idna-3.20-py3-none-any.whl", hash = "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"},
-    {file = "idna-3.20.tar.gz", hash = "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"},
+    {file = "idna-3.21-py3-none-any.whl", hash = "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"},
+    {file = "idna-3.21.tar.gz", hash = "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"},
 ]
 
 [package.extras]
@@ -385,13 +388,13 @@ drafts = ["pycryptodome"]
 
 [[package]]
 name = "markdown-it-py"
-version = "4.2.0"
+version = "4.3.0"
 description = "Python port of markdown-it. Markdown parsing, done right!"
 optional = false
 python-versions = ">=3.10"
 files = [
-    {file = "markdown_it_py-4.2.0-py3-none-any.whl", hash = "sha256:9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a"},
-    {file = "markdown_it_py-4.2.0.tar.gz", hash = "sha256:04a21681d6fbb623de53f6f364d352309d4094dd4194040a10fd51833e418d49"},
+    {file = "markdown_it_py-4.3.0-py3-none-any.whl", hash = "sha256:7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa"},
+    {file = "markdown_it_py-4.3.0.tar.gz", hash = "sha256:91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"},
 ]
 
 [package.dependencies]
@@ -399,12 +402,13 @@ mdurl = ">=0.1,<1.0"
 
 [package.extras]
 benchmarking = ["psutil", "pytest", "pytest-benchmark"]
-compare = ["commonmark (>=0.9,<1.0)", "markdown (>=3.4,<4.0)", "markdown-it-pyrs", "mistletoe (>=1.0,<2.0)", "mistune (>=3.0,<4.0)", "panflute (>=2.3,<3.0)"]
+compare = ["markdown (>=3.4,<4.0)", "markdown-it-pyrs", "mistletoe (>=1.0,<2.0)", "mistune (>=3.0,<4.0)", "panflute (>=2.3,<3.0)"]
+coverage = ["coverage", "pytest-cov"]
 linkify = ["linkify-it-py (>=1,<3)"]
 plugins = ["mdit-py-plugins (>=0.5.0)"]
 profiling = ["gprof2dot"]
 rtd = ["ipykernel", "jupyter_sphinx", "mdit-py-plugins (>=0.5.0)", "myst-parser", "pyyaml", "sphinx", "sphinx-book-theme (>=1.0,<2.0)", "sphinx-copybutton", "sphinx-design"]
-testing = ["coverage", "pytest", "pytest-cov", "pytest-regressions", "pytest-timeout", "requests"]
+testing = ["flit_core (>=3.4,<5)", "pytest", "pytest-regressions", "pytest-timeout", "requests"]
 
 [[package]]
 name = "mdurl"
@@ -419,13 +423,13 @@ files = [
 
 [[package]]
 name = "pych-client"
-version = "0.4.7"
+version = "0.4.8"
 description = "A ClickHouse client for Python, with a command-line interface."
 optional = false
 python-versions = "<4.0,>=3.11"
 files = [
-    {file = "pych_client-0.4.7-py3-none-any.whl", hash = "sha256:c19c9bff57c197eda154ba28069a9a55689318bedb02d3332030d3a8fef96f83"},
-    {file = "pych_client-0.4.7.tar.gz", hash = "sha256:9d0654668d977df462123985717000978d3d5b62d1b18bd3a5c68cd5f1125582"},
+    {file = "pych_client-0.4.8-py3-none-any.whl", hash = "sha256:7351360e7b9110263523c6ed2647a40a36ff345710c220ff48f50bb038f8d58a"},
+    {file = "pych_client-0.4.8.tar.gz", hash = "sha256:3b07a24e89b73fd4eafaf84797dcb4a2d46637984b5610221d45f8eeb52f7881"},
 ]
 
 [package.dependencies]
@@ -448,74 +452,60 @@ files = [
 
 [[package]]
 name = "pygfc"
-version = "1.1.0"
+version = "1.2.0"
 description = "Implementation of a Generalized-Feistel Cipher for generating random permutations."
 optional = false
-python-versions = ">=3.6"
+python-versions = ">=3.8"
 files = [
-    {file = "pygfc-1.1.0-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:ab5607e38fafee3de6b43380bedbef395fe133b80b25ae6ea2f8ae6b01399a14"},
-    {file = "pygfc-1.1.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:e23f70e2f6bdc0314090ed8467f076f24565a7af76ffff04dff10266517def56"},
-    {file = "pygfc-1.1.0-cp310-cp310-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:32499fd5798badc59bea1bab8499b7aeb08ea262f2b8d4e536a69437d06a69e1"},
-    {file = "pygfc-1.1.0-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:e7994707946960ecebf7c8306885b9592b347186f1887e0e7ac344ed5b513d9e"},
-    {file = "pygfc-1.1.0-cp310-cp310-musllinux_1_2_i686.whl", hash = "sha256:14fdeb1c53fd185d702cb67d7c3ac7d58d669d5e4201a1c12ee9ccccc6b17267"},
-    {file = "pygfc-1.1.0-cp310-cp310-musllinux_1_2_x86_64.whl", hash = "sha256:c9403d7d2891a2fc7e8108c9468bedea30baccd4c54665333dddb3ab9e8e2ca3"},
-    {file = "pygfc-1.1.0-cp310-cp310-win32.whl", hash = "sha256:95b8028bd4c69c532926b51d006bb99fa33f45b47d29c5c516a19cac3bb66da5"},
-    {file = "pygfc-1.1.0-cp310-cp310-win_amd64.whl", hash = "sha256:ba78edc8b1907e58c6d35fe41436f8a392d694956789b005a403a380c5a2c3da"},
-    {file = "pygfc-1.1.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:3f916b5a53005d99197344ec560db777d71f84030ec5fa630410778aa945bdf2"},
-    {file = "pygfc-1.1.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:8d8036133c556b2a63a1dd2693fafad6c9344e9bdd5031f650669845e1cde77f"},
-    {file = "pygfc-1.1.0-cp311-cp311-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:eaf0b7511cfb367d5a2262f16480fb8e95167ecab02910bbc358d85de625de30"},
-    {file = "pygfc-1.1.0-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:3ec8ca1ef74354a7fd161c6ea493302bd1b8e6cf610f51a83d156ba97bc2b27e"},
-    {file = "pygfc-1.1.0-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:5bebb9c470f114a4274454205a501f3465177af3e0aceeead0d9e93a9a6e0142"},
-    {file = "pygfc-1.1.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:18c48491cfd36e51ac0cd9cb3a60b6861000f5845c4f014bcbaee4052d925626"},
-    {file = "pygfc-1.1.0-cp311-cp311-win32.whl", hash = "sha256:4badc7ecefeba8a9f58e68f5f10fedfa47edcb76844e2e439b42c4031b3767f9"},
-    {file = "pygfc-1.1.0-cp311-cp311-win_amd64.whl", hash = "sha256:2876aea3eed74dca15c354652410ed1841c1fec01c4124c72a1cbe12bf52f148"},
-    {file = "pygfc-1.1.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:94163d56376189aca5157230076a273916f928e3f9f43f2f042a5429f0dc1d74"},
-    {file = "pygfc-1.1.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:1473385670e7cd1d554e6a8fa8261a0feb062aadc04706f5fa714ac7fee5ef42"},
-    {file = "pygfc-1.1.0-cp312-cp312-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:1174f016fee429e41fcf80aceb2645a4eac6a4aec0ba895c17b42ffc55b27e53"},
-    {file = "pygfc-1.1.0-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:2674990ce017d14d1307158e67f18b713a2ef61edda8bda7d105780a19605f75"},
-    {file = "pygfc-1.1.0-cp312-cp312-musllinux_1_2_i686.whl", hash = "sha256:492d5bbcd6f2b4d82862c9cab6fb77ee7ca6f5bd0e1f718f7922f8211a6880bc"},
-    {file = "pygfc-1.1.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:d7a3f8052de89a55de9911bee0ad589ff7176a79071b251ddc0687eeaae6b2f3"},
-    {file = "pygfc-1.1.0-cp312-cp312-win32.whl", hash = "sha256:e47b40be3b5442873af409ea716f40876130dd0b1250ce6fb2134bc3eda6c490"},
-    {file = "pygfc-1.1.0-cp312-cp312-win_amd64.whl", hash = "sha256:3c08036158423b37ee0d83bbbf550ee7c118acae9a06debbc5b3dcf312c95608"},
-    {file = "pygfc-1.1.0-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:44833f54e83a53cb2a34db86883ab341bb66732e8545a3ab8681d4b051e27338"},
-    {file = "pygfc-1.1.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:4e89521457b481ef2fa1ccf6df3fe8cf21378d188b75d5bb4185f1d7ca6e03b7"},
-    {file = "pygfc-1.1.0-cp313-cp313-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:2992528c32bc9fe0a6658a4631daa647f53fae45181f948e66bbd6d5f006df59"},
-    {file = "pygfc-1.1.0-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:d28df6c7955a122c5586540b61b4d355f1f4fe90814021a9bb7a78d749e5cd55"},
-    {file = "pygfc-1.1.0-cp313-cp313-musllinux_1_2_i686.whl", hash = "sha256:6255af20f1cc727e3cdb821f2d8c748f6f62a7bc7d4130ad20042d553efa79b2"},
-    {file = "pygfc-1.1.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:6140627d70a4d6701444c0d9431396e43441abdc2c5cc97848e2b4d15329a7cf"},
-    {file = "pygfc-1.1.0-cp313-cp313-win32.whl", hash = "sha256:881d60fc0c05bbf37f4392b1dd16f78bd7a0a65d2704a50e751c28e9f63b1057"},
-    {file = "pygfc-1.1.0-cp313-cp313-win_amd64.whl", hash = "sha256:c6cde4fe97d24ee539304b5a27ce08e9ac619a2abec911507c0ce4df55259df6"},
-    {file = "pygfc-1.1.0-cp36-cp36m-macosx_10_9_x86_64.whl", hash = "sha256:3de3dec6e6f9cfc6864571b09b21ad5643e51311ed9d160f867a528a55f202f9"},
-    {file = "pygfc-1.1.0-cp36-cp36m-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:b40c6c23cf087099789a7a61fcfca2c5772b1719920a5530b8cc9cd95ba69340"},
-    {file = "pygfc-1.1.0-cp36-cp36m-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:9b3b007b5693da3386320a39918e6d0d423957036dd150e3ff3c323e7da500f2"},
-    {file = "pygfc-1.1.0-cp36-cp36m-musllinux_1_2_i686.whl", hash = "sha256:d4bbe68f23c4e567e0a3b8e978b3340cf8a22480aaf7e08cd98d1b556dc250a6"},
-    {file = "pygfc-1.1.0-cp36-cp36m-musllinux_1_2_x86_64.whl", hash = "sha256:528d13decd452ff46b293d44bb9f442ec468ac805f98647fdcf3ae922bd55f9f"},
-    {file = "pygfc-1.1.0-cp36-cp36m-win32.whl", hash = "sha256:06cf91f7b031f6f7fe1e732787238dfa68ec58f13bc14907fc56f57065de33d3"},
-    {file = "pygfc-1.1.0-cp36-cp36m-win_amd64.whl", hash = "sha256:c205b405138dd5c8a2e88a36d73c4a6ec911d778cedc6c2f0f83b03b01832ee8"},
-    {file = "pygfc-1.1.0-cp37-cp37m-macosx_10_9_x86_64.whl", hash = "sha256:31b78aed33445467e985f4665d460afc01a7445b4de31dc10edfa65a646a49ae"},
-    {file = "pygfc-1.1.0-cp37-cp37m-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:0a6e0128fe22faaf38a1d313379fc331d597e7fbc02cb1e41f44002b46f61b83"},
-    {file = "pygfc-1.1.0-cp37-cp37m-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:eddf84856f9a7ef2d12a7413110499237de9911dc9102ee078612d012663937d"},
-    {file = "pygfc-1.1.0-cp37-cp37m-musllinux_1_2_i686.whl", hash = "sha256:9c2150db9ca35451d09613d891c9e5750d549ddf2055688bc78e8ac95ef66b3e"},
-    {file = "pygfc-1.1.0-cp37-cp37m-musllinux_1_2_x86_64.whl", hash = "sha256:442c70d26d2c0a157ef7058f8b73eacbcc10dd8a34ecea4290e4677cffa7336a"},
-    {file = "pygfc-1.1.0-cp37-cp37m-win32.whl", hash = "sha256:1650f1fe3f968fca86e3937c4105d38f16938b2f14a7133c1559f5654cba3698"},
-    {file = "pygfc-1.1.0-cp37-cp37m-win_amd64.whl", hash = "sha256:8e3ef1115e760cdc53e8bda61d93fcd58c800541e2fcf8ef523bb4755e36be0e"},
-    {file = "pygfc-1.1.0-cp38-cp38-macosx_10_9_x86_64.whl", hash = "sha256:c3a990e5d6fc9b29232fce9bffbe8833fe7afd1bd270a39a35a8118c90ce744c"},
-    {file = "pygfc-1.1.0-cp38-cp38-macosx_11_0_arm64.whl", hash = "sha256:ec3677541f1c1aa31da1067437f3e1cb917fe2f1f3249482ef17d6ac396ea789"},
-    {file = "pygfc-1.1.0-cp38-cp38-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:01d33308ec98389a12863cf768bcafc1a75bc2a594cc15951e73e732a2664e6a"},
-    {file = "pygfc-1.1.0-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:2683d0b02dd80dbc3be31ae35667e4f6a8209a75b211ca05cbc93a308a1cb855"},
-    {file = "pygfc-1.1.0-cp38-cp38-musllinux_1_2_i686.whl", hash = "sha256:03c04c5a81af74c08180fce90d59a79b96a56a327171ff0c709c1bec971d4efb"},
-    {file = "pygfc-1.1.0-cp38-cp38-musllinux_1_2_x86_64.whl", hash = "sha256:4d42dc88198f7c7a10d94d9c56d86d6add2c03dde49a52746625ffc5073242ee"},
-    {file = "pygfc-1.1.0-cp38-cp38-win32.whl", hash = "sha256:c7062ac604720ef7ae4ce0270647ddcdf9bcdd0d9df18f558c545c9fdcbc917d"},
-    {file = "pygfc-1.1.0-cp38-cp38-win_amd64.whl", hash = "sha256:fa71c3bf9733c3c0f0e8b62d913bad229ef306b010a3b54a9445812f3612b481"},
-    {file = "pygfc-1.1.0-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:651616050ed126da977ec064b3f9500c294b82aab78308a1cf50f0f3fac8fe74"},
-    {file = "pygfc-1.1.0-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:41b9a7df99353adb76758a80639d6d8b7b5023e0563b0060c309efd2ac96a8ab"},
-    {file = "pygfc-1.1.0-cp39-cp39-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:d8a1dc53cea910210213fe472d785d22976835ab75549c73d8f52977a141380e"},
-    {file = "pygfc-1.1.0-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:7a19347013c188f8616a37d7f852a2fc9efaad0823c3156208e16a3eb57c33bd"},
-    {file = "pygfc-1.1.0-cp39-cp39-musllinux_1_2_i686.whl", hash = "sha256:b898c04e87d0236701982529017a511213f812417e51dbe5cbdda7e6f605c1d9"},
-    {file = "pygfc-1.1.0-cp39-cp39-musllinux_1_2_x86_64.whl", hash = "sha256:3e9bd09c94a4d2158c72d947051a4137aac4b5d82efd048ed9b75669386a5aee"},
-    {file = "pygfc-1.1.0-cp39-cp39-win32.whl", hash = "sha256:faeadb8cf27333199a0d0e47525507318fa74f47831ac676d15bc9a4b4eb90b9"},
-    {file = "pygfc-1.1.0-cp39-cp39-win_amd64.whl", hash = "sha256:be1a76c4279d729071d733cc0bdc540450a93590ab1eac6414c8cea620f5160d"},
-    {file = "pygfc-1.1.0.tar.gz", hash = "sha256:4fcb70fa9226f9179fe4876ca15f31c8498aec5bd875aa715dc1d2df71d61bd9"},
+    {file = "pygfc-1.2.0-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:2d62581a3d11dbf956ebc8ef9ae387bced02b76a2ae9f0e774b9fa7507f3f18a"},
+    {file = "pygfc-1.2.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:78754bb60ac7f183b457fa04cb0e8516070e1ff67205a1be175e4404873af898"},
+    {file = "pygfc-1.2.0-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:530bdc37861b1ca164fe7bef379b49e673c6a83ddbcec2bb2f653ec6dba9262e"},
+    {file = "pygfc-1.2.0-cp310-cp310-musllinux_1_2_x86_64.whl", hash = "sha256:ea1c8cb8e5bdafd581b649b1d5fb49dd4bffbcaeacc609b507bdd209a4101fa9"},
+    {file = "pygfc-1.2.0-cp310-cp310-win32.whl", hash = "sha256:9c8acde81c21b5252c44873d0d9a014ab1690244569c37b0b25df6faa74b95df"},
+    {file = "pygfc-1.2.0-cp310-cp310-win_amd64.whl", hash = "sha256:8bc8512b855252189d5ec7806a0c64a03886f78e62235a86b3e42acfe044e0c8"},
+    {file = "pygfc-1.2.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:d6f5f28b65ad145a8a8cefb9b0a7031fe60a2eedd049d9f7457044942c5a1f51"},
+    {file = "pygfc-1.2.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:c5762f658a1b865d429b7ca674e2a454627f38bc6ded716acb83564d136327cf"},
+    {file = "pygfc-1.2.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:27165277b000d7c338e2c59578337df87ce076deb67e782ca4913234e2a32f09"},
+    {file = "pygfc-1.2.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:256de36d473fe3f50a9d602f429f61db1f30c96dc78c2c773802485d46bcdad0"},
+    {file = "pygfc-1.2.0-cp311-cp311-win32.whl", hash = "sha256:ca8fb7e803b5f212bc1008a0c42321a18ce9c66c427a000e78b895ace8fcc469"},
+    {file = "pygfc-1.2.0-cp311-cp311-win_amd64.whl", hash = "sha256:726427a9a435ab97af4d0772fcf6aafaabd71d8d052817b37aa5769493b0334b"},
+    {file = "pygfc-1.2.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:a32f437917666b9943ecd6bf557c13908f55dd0c3e24e166196aef94b4e0f36c"},
+    {file = "pygfc-1.2.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:4df3143d1fec6e3c5b714cf968a3c796a0532291900f1208c6acec17bd53564e"},
+    {file = "pygfc-1.2.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:01bcbba0053c78a0a1fa7f2c9b4ee4f036d4451f9e0eecdbd23d180befcbe420"},
+    {file = "pygfc-1.2.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:c2db6194d3a52fec2b8142ad6e2d76db2afd5b3b383a90d852ee5e16c61de8a9"},
+    {file = "pygfc-1.2.0-cp312-cp312-win32.whl", hash = "sha256:41250166fbf0c7fef061b74ed92cf74a0668848efc47bfd5d230df12962403ab"},
+    {file = "pygfc-1.2.0-cp312-cp312-win_amd64.whl", hash = "sha256:58ee0898ec92879515f0743d300e96f4e99bcdd453ea3b6ee0be5b4a07720707"},
+    {file = "pygfc-1.2.0-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:c6b01829ed9471af1e5bb229679d169f6ee9fb2e5be3b2eb631c7958eb5f8837"},
+    {file = "pygfc-1.2.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:5f6e998b797faf0888acd6ad9367c38b616302b0752c7f4cae5fd8f0d3af72c4"},
+    {file = "pygfc-1.2.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:f692e99475c90f3fcffe01a85087c44170037bfc647bec7e52d3042f05e3c765"},
+    {file = "pygfc-1.2.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:1bdd3a96f78a2bb880df633b8fb384acae373a2552b90a30967a40c369482f1a"},
+    {file = "pygfc-1.2.0-cp313-cp313-win32.whl", hash = "sha256:710dd23a78b39dc82e4341be67fd7491a0fef370fae1a721b70011c3096049f2"},
+    {file = "pygfc-1.2.0-cp313-cp313-win_amd64.whl", hash = "sha256:8b05f726f3f6f67d36d2632519b0c1defdf12d98b13d437748bea7da51e92435"},
+    {file = "pygfc-1.2.0-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:947dbe2fc3931436e830b48baac7b131f4a137b42de9a8d1dcf8b19a55ef9aa3"},
+    {file = "pygfc-1.2.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:abb9e8927a23a3ac7a7fe3e1c5bae1c52d30fa7291f8af5ff46e8119c6d5732c"},
+    {file = "pygfc-1.2.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:91f82ad4d753e8d3e62ac5caae7d4933039f92f5202560cd2a9950e5fd70c0b5"},
+    {file = "pygfc-1.2.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:c9ea6613e1f721c89feca9e564c1e7f988988f9eabc23912aeb40149de0c1986"},
+    {file = "pygfc-1.2.0-cp314-cp314-win32.whl", hash = "sha256:14cca6720e9cc0322c8c4091d18f1290f7fa1ea5a6381eb50b7cf239cc663325"},
+    {file = "pygfc-1.2.0-cp314-cp314-win_amd64.whl", hash = "sha256:6f6c2dc6044a3ef138b9000e50220d9691ac23ea59572220a19e4ba9f75d9782"},
+    {file = "pygfc-1.2.0-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:39c13f0d281eadbcc1e5cde9c307846282da621a576031f8a9a826e2fab1ecf8"},
+    {file = "pygfc-1.2.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:c7d0fa2d1cd2d1273fc9a266a2d06fb83eb3098be89a37d49d160b5fb311088c"},
+    {file = "pygfc-1.2.0-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:6c155ca1cd51ea53e5b5d6a416ab3676be8dddab4a7e69c14130d1dfadf94104"},
+    {file = "pygfc-1.2.0-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:fadf4294d9b913d1716fe52190ca8240b85dd78576bc2a793f77177b960707c9"},
+    {file = "pygfc-1.2.0-cp314-cp314t-win32.whl", hash = "sha256:bbf315fc44748397c2eb4608270efc89d49f0386b7e4aa77c63cf17624b37217"},
+    {file = "pygfc-1.2.0-cp314-cp314t-win_amd64.whl", hash = "sha256:ce042a89872a876c5386de8d87d5036bdc026645f82528de8ed8fcbf84309f16"},
+    {file = "pygfc-1.2.0-cp38-cp38-macosx_10_9_x86_64.whl", hash = "sha256:81c210abf9b6b6d3633d303d2a5a6a3672f5bb04b74e2270f171f817391822e7"},
+    {file = "pygfc-1.2.0-cp38-cp38-macosx_11_0_arm64.whl", hash = "sha256:122b90fda467916926f1262baf919a8f8fd817bab426efa8f97d77de41b46fc6"},
+    {file = "pygfc-1.2.0-cp38-cp38-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:b9927ba463f9e236a07aa67b715e5135d010231a8b363f18a7ef9e88822f8ce2"},
+    {file = "pygfc-1.2.0-cp38-cp38-musllinux_1_2_x86_64.whl", hash = "sha256:08cb0c44e49979edb53711e803efaf922de9316d1078e49cebcc388c64d89af9"},
+    {file = "pygfc-1.2.0-cp38-cp38-win32.whl", hash = "sha256:85b500ea1b6099e80421cf396008ac72967f4e96006dcc2f0ea9bc1ae261f9df"},
+    {file = "pygfc-1.2.0-cp38-cp38-win_amd64.whl", hash = "sha256:ff034c9a6414d8be2851d57be765676f42bd409001ef4622fb93c967ff90a47c"},
+    {file = "pygfc-1.2.0-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:bc7765d3cfb4846351fec4a54f364a7a29fdb98bf875997fb9b933301e0b37c8"},
+    {file = "pygfc-1.2.0-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:7088566f39e7aea6f4cf5563eedab46b5755c5e1b642b8630ce8da286201f487"},
+    {file = "pygfc-1.2.0-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:e8337bf22a7117b65d659bb8cb85017ff54e2991aba0e31ab849e0f6850fa2eb"},
+    {file = "pygfc-1.2.0-cp39-cp39-musllinux_1_2_x86_64.whl", hash = "sha256:dd6d4aff1bb0ffa213aeb00d87bf1bcc21ba83bd4fccf899d06b07735991ecfc"},
+    {file = "pygfc-1.2.0-cp39-cp39-win32.whl", hash = "sha256:1da6bff0490df19971266500f6b59fd71944da9722373d15299f99db9b2c49c4"},
+    {file = "pygfc-1.2.0-cp39-cp39-win_amd64.whl", hash = "sha256:d293d8352c11a2596e6745d60239cd29e5a745f3758f9b5322112d9e23f0c2c5"},
+    {file = "pygfc-1.2.0.tar.gz", hash = "sha256:b4a94fc47cd9eb44eb954b77a3ef4c1b3f661d03eeb08715e6fbead056ec3b97"},
 ]
 
 [[package]]
